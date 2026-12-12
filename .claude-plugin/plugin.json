@@ -1,0 +1,26 @@
+{
+  "name": "domain-health-check",
+  "displayName": "Domain Health Check",
+  "version": "1.0.0",
+  "description": "Check any business domain's website, SSL, DNS, domain expiry and email setup (SPF, DKIM, DMARC), rank a list of local-business domains by real problems found, and turn findings into a plain-English client summary or click-by-click DNS fix steps for the domain's own DNS host.",
+  "author": {
+    "name": "Cal6ix",
+    "email": "jp@cal6ix.com",
+    "url": "https://cal6ix.com"
+  },
+  "homepage": "https://domainhealth.cal6ix.com/docs",
+  "privacyPolicyUrl": "https://domainhealth.cal6ix.com/privacy",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "dns",
+    "ssl",
+    "email deliverability",
+    "dmarc",
+    "spf",
+    "dkim",
+    "domain audit",
+    "website audit",
+    "agency"
+  ]
+}

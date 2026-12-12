@@ -1,0 +1,16 @@
+{
+  "name": "cal6ix",
+  "description": "Claude plugins from Cal6ix.",
+  "owner": {
+    "name": "Cal6ix",
+    "email": "jp@cal6ix.com"
+  },
+  "plugins": [
+    {
+      "name": "domain-health-check",
+      "source": "./",
+      "description": "Website, SSL, DNS, domain-expiry and email-authentication checks for business domains, with prospect ranking, client-ready summaries and DNS fix steps.",
+      "version": "1.0.0"
+    }
+  ]
+}
