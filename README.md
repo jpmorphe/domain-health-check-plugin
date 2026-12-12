@@ -9,10 +9,10 @@ Live, read-only checks of any business domain from inside Claude: website and HT
 Slash commands: `/prospect-scan` and `/dns-fix`.
 
 ## Install
-In Claude Code (replace `<owner>/<repo>` with this repository once it is published):
+In Claude Code (replace `jpmorphe/domain-health-check-plugin` with this repository once it is published):
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add jpmorphe/domain-health-check-plugin
 /plugin install domain-health-check@cal6ix
 ```
 

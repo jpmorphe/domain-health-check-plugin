@@ -25,5 +25,6 @@
     "domain audit",
     "website audit",
     "agency"
-  ]
+  ],
+  "repository": "https://github.com/jpmorphe/domain-health-check-plugin"
 }
