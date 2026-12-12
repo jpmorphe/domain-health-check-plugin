@@ -9,10 +9,10 @@ Turn a list of business domains into a ranked list of who has real, fixable prob
 
 ## Steps
 1. **Collect domains.** Pull every domain or URL out of the user's message or file. Strip paths and emails down to the domain. If there are more than 10, process them in batches of 10 and say so.
-2. **Scan.** Call `scan_prospect_domains` with the list. It returns results already sorted by `opportunity` (high, medium, low, skip) plus any `rejected` inputs.
+2. **Scan.** Call `scan_domains` with the list. It returns results already sorted by `priority` (high, medium, low, skip), plus any `rejected` inputs and any `timed_out` domains (re-run those one at a time with `audit_domain`).
 3. **Show the ranked table first**, one row per domain:
 
-   | Rank | Domain | Opportunity | Top issue (plain English) | DNS host | Email provider |
+   | Rank | Domain | Priority | Top issue (plain English) | DNS host | Email provider |
    |---|---|---|---|---|---|
 
    - Put `skip` domains (parked, for sale, no active site or email) in a separate short "Skipped" list with the reason. Never pitch a parked domain.
@@ -35,3 +35,6 @@ Commercial email in the US must follow CAN-SPAM: a truthful subject line and sen
 - Forwarding-only mail (for example Namecheap eforward, ImprovMX, Cloudflare Email Routing) does not need DKIM for receiving. Do not flag it.
 - Respect each finding's `confidence`. For `medium` or `low`, say "appears" or "could not confirm", not "is".
 - If a check returned an error or timed out, say it could not be checked. Do not guess the result.
+- A homepage that returns 401, 403 or 429, or an http-to-https redirect the tool reports as unknown (`null`), means bot protection or a login wall, not an outage. Never call the site "down" or "broken"; say the automated check was blocked and suggest opening it in a browser.
+- `priority` (high / medium / low / skip) is an internal ranking for the user. Never show priority labels, scores or "skip" wording to a business owner or put them in client-facing text.
+- Any `rua=mailto:dmarc-reports@<domain>` value is a placeholder: tell the user to replace it with a real mailbox they monitor (or a DMARC reporting service address) before publishing.

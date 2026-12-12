@@ -9,9 +9,12 @@
     "url": "https://cal6ix.com"
   },
   "homepage": "https://domainhealth.cal6ix.com/docs",
+  "documentationUrl": "https://domainhealth.cal6ix.com/docs",
+  "supportUrl": "https://domainhealth.cal6ix.com/support",
   "privacyPolicyUrl": "https://domainhealth.cal6ix.com/privacy",
+  "termsOfServiceUrl": "https://domainhealth.cal6ix.com/terms",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "keywords": [
     "dns",
     "ssl",

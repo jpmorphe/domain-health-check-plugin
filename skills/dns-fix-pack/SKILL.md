@@ -40,3 +40,6 @@ Give exact, copy-paste records and click-by-click steps for the domain's real DN
 - Forwarding-only mail (for example Namecheap eforward, ImprovMX, Cloudflare Email Routing) does not need DKIM for receiving. Do not flag it.
 - Respect each finding's `confidence`. For `medium` or `low`, say "appears" or "could not confirm", not "is".
 - If a check returned an error or timed out, say it could not be checked. Do not guess the result.
+- A homepage that returns 401, 403 or 429, or an http-to-https redirect the tool reports as unknown (`null`), means bot protection or a login wall, not an outage. Never call the site "down" or "broken"; say the automated check was blocked and suggest opening it in a browser.
+- `priority` (high / medium / low / skip) is an internal ranking for the user. Never show priority labels, scores or "skip" wording to a business owner or put them in client-facing text.
+- Any `rua=mailto:dmarc-reports@<domain>` value is a placeholder: tell the user to replace it with a real mailbox they monitor (or a DMARC reporting service address) before publishing.

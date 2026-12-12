@@ -19,14 +19,14 @@ In Claude Code (replace `<owner>/<repo>` with this repository once it is publish
 Or add only the server as a connector: `https://domainhealth.cal6ix.com/mcp` (Streamable HTTP, no authentication).
 
 ## Try it
-> Here are five local businesses from last night's chamber mixer: edrobleslaw.com, bayareadentalcare.com, shimmysway.com, cal6ix.com, example.com. Which ones have real email, SSL or domain-expiry problems, and what exactly would fix each one?
+> Here are three business websites: example.com, example.org, example.net. Which ones have real email, SSL or domain-expiry problems, and what exactly would fix each one?
 
 > Write a client-ready summary of example.com's website and email setup.
 
 > /dns-fix example.com dmarc
 
 ## Tools provided by the server
-`check_website`, `check_ssl`, `check_dns`, `check_email_setup`, `check_links`, `audit_domain`, `scan_prospect_domains`. All are read-only. Documentation: https://domainhealth.cal6ix.com/docs · Privacy: https://domainhealth.cal6ix.com/privacy · Support: jp@cal6ix.com
+`check_website`, `check_ssl`, `check_dns`, `check_email_setup`, `check_links`, `audit_domain`, `scan_domains`. All are read-only. Documentation: https://domainhealth.cal6ix.com/docs · Privacy: https://domainhealth.cal6ix.com/privacy · Support: jp@cal6ix.com
 
 Not affiliated with Anthropic.
 
